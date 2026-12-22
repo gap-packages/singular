@@ -26,7 +26,7 @@ gap> ReadPackage("singular", "contrib/agcode.g");;
 
 Let <M>F</M> be a finite and prime field. The function
 <A>AllPointsOnCurve( f, F )</A> computes a list of 
-generators of maximal ideals representing rationals
+generators of maximal ideals representing rational
 points on a curve <M>X</M> defined by <M>f(x,y)=0</M>.
 
 <Example>

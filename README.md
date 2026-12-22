@@ -29,7 +29,7 @@ Installing `singular`:
 
         sing_exec:="/usr/local/bin/Singular";
 
-   Alteratively, one can give this path inside a GAP session, with the
+   Alternatively, one can give this path inside a GAP session, with the
    same command.
 
 3. It should work. From within GAP things are started with
@@ -82,7 +82,7 @@ hang Gap, such as
     SingularInterface("execute", ["pause()"], "def" );
 
 
-Hints, bug reports, patches, requests of other functionalities, and so on
+Hints, bug reports, patches, requests for other functionalities, and so on
 are welcome, please submit them at
 <https://github.com/gap-packages/singular/issues>
 Please add the output of SingularReportInformation(); to your report.
