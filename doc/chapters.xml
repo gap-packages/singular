@@ -75,7 +75,7 @@ skip it.
 
 
 The work for the package <Package>singular</Package> has been started by 
-Willem de Graaf, that planned this package as an interface to the 
+Willem de Graaf, who planned this package as an interface to the 
 function of <Package>Singular</Package> that calculates the Groebner 
 bases.
 
@@ -117,7 +117,7 @@ Gema M. Diaz has helped with some testing and reports.
 
 <Package>Singular</Package> is <Q>A Computer Algebra System for Polynomial
 Computations</Q> developed by G.-M. Greuel, G. Pfister, and H. Sch\"onemann, 
-at Centre for Computer Algebra, University of Kaiserslautern.
+at the Centre for Computer Algebra, University of Kaiserslautern.
 
 The authors of the &GAP; package <Package>singular</Package> are not
 involved in the development of the system <Package>Singular</Package>, and
@@ -209,7 +209,7 @@ and is developed by several people (<Q>The &GAP; Group</Q>).
 &GAP; is not included in this package, and can be obtained for free from
 <URL>https://www.gap-system.org/</URL>. There, one can find also its
 documentation, installing instructions, the source code, and support if
-needed. The &GAP; system will run on any machine with an Unix-like or
+needed. The &GAP; system will run on any machine with a Unix-like or
 recent Windows or MacOS operating system and with a reasonable amount of
 ram and disk space.
 
@@ -268,7 +268,7 @@ files of <Package>Singular</Package> can peaceably coexist under the same
 <File>/usr/local/</File> tree.
 <P/>
 Before trying the interface, make sure that <Package>Singular</Package> is
-installed and working as stand-alone program.
+installed and working as a stand-alone program.
 
 </Subsection>
 
@@ -425,7 +425,7 @@ gap> SingularTempDirectory := Directory( "/tmp" );
 dir("/tmp/")
 </Log>
 
-On Windows, <Package>Singular</Package> version 3 may be not executed
+On Windows, <Package>Singular</Package> version 3 may not be executed
 directly, but may be executed as <A>bash Singular</A>. In this case, the
 variables <Ref Var="sing_exec"/>,
 <Ref Var="sing_exec_options"/>, <Ref Var="SingularTempDirectory"/>
@@ -514,7 +514,7 @@ See <Ref Subsect="platforms"/> for technical details.
 Explicit use of <A>StartSingular</A> is not necessary. 
 
 If <A>StartSingular</A> is called when a previous 
-<Package>Singular</Package> session is running, than session will be 
+<Package>Singular</Package> session is running, that session will be 
 closed, and a new session will be started.
 
 <P/>
@@ -559,7 +559,7 @@ gap> SingularHelp( "" ); # a Mozilla window appears
 
 The <Package>Singular</Package> function <A>system</A> can be accessed
 via the function <Ref Func="SingularInterface"/>.
-Some only-text browsers may be not supported by the interface.
+Some only-text browsers may not be supported by the interface.
 </Description>
 </ManSection>
 
@@ -714,7 +714,7 @@ After this assignment, all the functions of the interface will work with
 this ring.
 However, for some functions (those having rings, ideals, or modules as 
 arguments) it is not necessary to explicitly set the base
-ring first, because in these cases the functions arguments contains
+ring first, because in these cases the functions' arguments contain
 information about a ring that will be used as a base-ring. This will be
 specified for each function in the corresponding section of this manual.
 
@@ -774,7 +774,7 @@ gap> SingularLibrary( "general.lib" );
 
 
 The function <A>SingularInterface</A> provides the general interface that
-enables to apply the <Package>Singular</Package> functions to the &GAP;
+enables one to apply the <Package>Singular</Package> functions to the &GAP;
 objects. Its arguments are the following:
 
 <List>
@@ -844,7 +844,7 @@ The function <A>SingularInterface</A> is oriented towards the
 kind-of-objects/data-types, and not to the functions of
 <Package>Singular</Package>, because in this way it is much more general.
 The user can use ``all'' the existing functions of
-<Package>Singular</Package> and the interface is not bounded to the
+<Package>Singular</Package> and the interface is not bound to the
 state of implementation of <Package>Singular</Package>: future functions
 and user-defined functions will be automatically supported. 
 
@@ -927,7 +927,7 @@ gap> SingularInterface( "primdecGTZ", [ I ], "def" );
 </Example>
 
 In the next example are calculated the first syzygy module of an ideal,
-and the resultant of two polynomials with respect a variable. Note that in
+and the resultant of two polynomials with respect to a variable. Note that in
 this case it is not necessary to set the base-ring with <Ref
 Func="SingularSetBaseRing"/>, in the first case because the input <A>I</A>
 is of type "ideal", and in the second case because the base-ring was
@@ -1034,7 +1034,7 @@ for that, <Ref Oper="GroebnerBasis" BookName="ref"/>, are done by
 <P/> 
 <Package>Singular</Package> claims that it <Q>features one 
 of the fastest and most general implementations of various algorithms for 
-computing Groebner bases</Q>. The &GAP;'s internal function claims to be
+computing Groebner bases</Q>. &GAP;'s internal function claims to be
 <Q>a na{\"\i}ve implementation of Buchberger's algorithm (which is mainly 
 intended as a teaching tool): it might not be sufficient for serious 
 problems.</Q>
@@ -1216,12 +1216,11 @@ gap> GeneratorsOfInvariantRing( R, G );
 <Label Name="platforms"/>
 
 This package has been developed mainly on a Linux platform, with &GAP;
-version 4.4, and <Package>Singular</Package> version 2-0-4. A reasonable
-work has been done to ensure backward compatibility with previous versions
+version 4.4, and <Package>Singular</Package> version 2-0-4. Reasonable work has been done to ensure backward compatibility with previous versions
 of &GAP; 4, but some features may be missing. This package has been tested
 also with some other versions of Singular, including 2-0-3, 2-0-5, and 
 2-0-6, and on other Unix systems. It has been tested also on Windows, 
-but it is reported to be slower that on Linux.
+but it is reported to be slower than on Linux.
 
 <P/>
 
@@ -1253,7 +1252,7 @@ In this case, &GAP; interacts with a unique continuous session of
 In the case that the &GAP; function <A>InputOutputLocalProcess</A> is not
 available, then the singular interface will use the &GAP; function 
 <Ref Func="Process" BookName="ref"/>. In this case only a limited
-subset of the functionality of the interface are available: for example
+subset of the functionality of the interface is available: for example
 <Ref Func="StartSingular"/> and <Ref Func="GeneratorsOfInvariantRing"/>
 are not available, but <Ref Func="GroebnerBasis"/> is; <Ref
 Func="SingularInterface"/> supports less data types.
