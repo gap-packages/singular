@@ -3,7 +3,7 @@ Katsura:= function( F, n )
     local   R,  vars,  x1,  x2,  x3,  x4,  x5,  x6,  x7,  x8,  pols,  
             I,  x9,  x10;
     
-    # From Fauge're's website `http://calfor.lip6.fr/~jcf/Benchs/index.html'
+    # From Fauge're's website `https://web.archive.org/web/20030418064917/http://calfor.lip6.fr:80/~jcf/Benchs/index.html'
     
     if n= 7 then
         

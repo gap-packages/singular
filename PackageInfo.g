@@ -33,7 +33,7 @@ Persons := [
   IsAuthor := true,
   IsMaintainer := false,
   Email := "degraaf@science.unitn.it",
-  WWWHome := "https://www.science.unitn.it/~degraaf/",
+  WWWHome := "https://degraaf.maths.unitn.it/",
   PostalAddress := Concatenation( [
                      "Willem de Graaf\n",
                      "Dipartimento di Matematica\n",
